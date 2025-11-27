@@ -1,0 +1,5 @@
+tinytuya
+prometheus_client
+beautifulsoup4
+speedtest-cli
+paramiko
